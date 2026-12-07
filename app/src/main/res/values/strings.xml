@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Camera Overlay</string>
+    <string name="a11y_desc">Lets one remote button show or hide the camera window (long press: camera sound level). No other keys are read or changed.</string>
+</resources>

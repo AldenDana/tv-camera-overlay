@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101418">
+
+    <LinearLayout
+        android:layout_width="720dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingTop="40dp"
+        android:paddingBottom="40dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp" />
+
+        <TextView
+            android:id="@+id/status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="18dp"
+            android:textColor="#9FB3C8"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/permission"
+            style="@style/Row"
+            android:text="Allow display over other apps"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/toggle"
+            style="@style/Row"
+            android:text="Show camera" />
+
+        <Button
+            android:id="@+id/key"
+            style="@style/Row" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Remote button: short press shows or hides the camera. Long press: camera sound, change it with Left / Right."
+            android:textColor="#7F93A8"
+            android:textSize="13sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Camera sound"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp" />
+
+            <Button
+                android:id="@+id/volDown"
+                android:layout_width="90dp"
+                android:layout_height="wrap_content"
+                android:text="−"
+                android:textSize="24sp" />
+
+            <TextView
+                android:id="@+id/volume"
+                android:layout_width="110dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="22sp" />
+
+            <Button
+                android:id="@+id/volUp"
+                android:layout_width="90dp"
+                android:layout_height="wrap_content"
+                android:text="+"
+                android:textSize="24sp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="100% = camera at full level. Above 100% boosts a quiet camera. The TV volume still controls everything."
+            android:textColor="#7F93A8"
+            android:textSize="13sp" />
+
+        <Button android:id="@+id/size" style="@style/Row" />
+        <Button android:id="@+id/corner" style="@style/Row" />
+        <Button android:id="@+id/target" style="@style/Row" />
+        <Button android:id="@+id/stats" style="@style/Row" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="Window title"
+            android:textColor="#9FB3C8" />
+
+        <EditText
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Optional, shown in the window corner"
+            android:textColorHint="#5F7388"
+            android:imeOptions="actionDone"
+            android:inputType="text"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Stream address (RTSP)"
+            android:textColor="#9FB3C8" />
+
+        <EditText
+            android:id="@+id/url"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="rtsp://homeassistant.local:8554/camera.front_door"
+            android:textColorHint="#5F7388"
+            android:imeOptions="actionDone"
+            android:inputType="textUri"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/save"
+            style="@style/Row"
+            android:text="Save title and address" />
+
+        <TextView
+            android:id="@+id/port"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:textColor="#7F93A8"
+            android:textSize="13sp" />
+    </LinearLayout>
+</ScrollView>
