@@ -20,8 +20,8 @@ android {
         minSdk = 28
         // 34 on purpose: the box runs Android 14, and 35 adds boot-start limits on media services.
         targetSdk = 34
-        versionCode = 2
-        versionName = "1.0.0"
+        versionCode = 3
+        versionName = "1.0.1"
         ndk { abiFilters += listOf("armeabi-v7a", "arm64-v8a") }
     }
     signingConfigs {

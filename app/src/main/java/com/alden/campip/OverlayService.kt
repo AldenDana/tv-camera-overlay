@@ -250,9 +250,11 @@ class OverlayService : Service() {
         return WindowManager.LayoutParams(
             w, h,
             WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY,
-            // Never take focus or touches: the remote keeps controlling the app underneath.
+            // Never take focus: the remote keeps controlling the app underneath.
+            // Deliberately NOT FLAG_NOT_TOUCHABLE: since Android 12 the system caps a
+            // touch-through overlay at 80 % opacity, which makes the picture see-through.
+            // (Touches outside the window still go to the app below.)
             WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or
-                WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE or
                 WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN,
             PixelFormat.TRANSLUCENT
         ).apply {
@@ -263,6 +265,7 @@ class OverlayService : Service() {
                 else -> Gravity.BOTTOM or Gravity.END
             }
             x = (screenW * 0.025f).roundToInt(); y = x
+            alpha = 1f
         }
     }
 
